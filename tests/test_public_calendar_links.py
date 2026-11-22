@@ -67,7 +67,10 @@ def test_calendar_actions_use_canonical_github_pages_urls():
     assert 'calendar.ics_url.replace(/^\\/+/, "")' in script
     assert "new URL(calendarPath, CALENDAR_BASE_URL).href" in script
     assert "window.location" not in script
-    assert script.count('href="${calendarUrl}"') == 3
+    assert "To subscribe, copy and paste this link into your calendar:" in script
+    assert '<code>${calendarUrl}</code>' in script
+    assert "btn-subscribe" not in script
+    assert script.count('href="${calendarUrl}"') == 1
 
 
 def test_pages_workflow_publishes_generated_files():

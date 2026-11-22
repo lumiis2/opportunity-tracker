@@ -305,17 +305,13 @@ main {
 }
 
 .subscription-url span,
-.subscription-url a {
+.subscription-url code {
     display: block;
 }
 
 .subscription-url span {
     margin-bottom: 2px;
     color: var(--muted);
-}
-
-.subscription-url a:hover {
-    text-decoration-thickness: 2px;
 }
 
 .card-links {
@@ -338,16 +334,6 @@ main {
     text-align: center;
     text-decoration: none;
     transition: background 150ms ease, border-color 150ms ease, color 150ms ease;
-}
-
-.btn-subscribe {
-    border-color: var(--text);
-    background: var(--text);
-    color: #fff;
-}
-
-.btn-subscribe:hover {
-    background: #363636;
 }
 
 .btn-download {

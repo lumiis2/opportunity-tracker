@@ -65,11 +65,10 @@ function renderCalendars(calendars, opportunities) {
                 <h3>Coming up</h3>
                 ${renderHighlights(opportunities, calendar.id)}
                 <div class="subscription-url">
-                    <span>Public calendar link</span>
-                    <a href="${calendarUrl}">${calendarUrl}</a>
+                    <span>To subscribe, copy and paste this link into your calendar:</span>
+                    <code>${calendarUrl}</code>
                 </div>
                 <div class="card-links">
-                    <a href="${calendarUrl}" class="btn btn-subscribe" aria-label="Subscribe to ${calendar.name}">Subscribe</a>
                     <a href="${calendarUrl}" class="btn btn-download" aria-label="Download ${calendar.name}" download>Download .ics</a>
                     ${datasetLink}
                 </div>

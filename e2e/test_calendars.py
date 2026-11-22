@@ -12,6 +12,15 @@ def test_homepage_loads_all_calendars(app_page):
     expect(
         app_page.get_by_role("heading", name="All Opportunities", exact=True)
     ).to_be_visible()
+    expect(
+        app_page.get_by_text(
+            "To subscribe, copy and paste this link into your calendar:", exact=True
+        )
+    ).to_have_count(7)
+    expect(app_page.locator(".subscription-url code").first).to_have_text(
+        "https://lumiis2.github.io/opportunity-tracker/graduation.ics"
+    )
+    expect(app_page.get_by_role("link", name="Subscribe", exact=True)).to_have_count(0)
 
 
 def test_overview_shows_built_opportunity_and_event_counts(app_page):
